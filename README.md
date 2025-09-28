@@ -17,21 +17,29 @@ A complete web application with user authentication using Passport.js and EJS te
 
 ## Web Pages
 
-### Home/Login Page
-- **URL:** http://localhost:3000/login
-- Simple login form
-- Link to registration page
-
 ### Registration Page  
 - **URL:** http://localhost:3000/register
 - User registration form
+  <img width="1920" height="1077" alt="image" src="https://github.com/user-attachments/assets/b78aa344-b514-4236-a90a-29c1c76f5cd6" />
+- Register success and check user in database
+    <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/84ce755e-cbfc-4bfe-9d48-8f9e4522ba61" />
 - Redirects to login after successful registration
+  
+### Home/Login Page
+- **URL:** http://localhost:3000/login
+- Simple login form
+  <img width="1909" height="1080" alt="image" src="https://github.com/user-attachments/assets/4d02b0b9-f1e5-42b5-bfbf-371fee3fb121" />
+- Login success and check with cookie 
+  <img width="1916" height="1071" alt="image" src="https://github.com/user-attachments/assets/79e4628f-d9f8-4af7-90f2-2d4eeb589ea8" />
+- Link to registration page
+
 
 ### Profile Page (Protected)
 - **URL:** http://localhost:3000/profile
 - Shows welcome message with username
 - Only accessible after login
 - Has logout link
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/434b6502-5770-4e7f-ae9d-77c7748cccf2" />
 
 ## How to Use
 1. **Register** - Go to `/register` and create an account
